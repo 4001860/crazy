@@ -9,3 +9,7 @@ DOMAIN-SUFFIX,testflight.apple.com
 
 # TestFlight 消息通知与测试分发
 DOMAIN-KEYWORD,testflight
+
+# 实测 Apple 图标 CDN；优先于微软规则中的宽泛 akadns.net
+DOMAIN,is1-ssl.mzstatic.com
+DOMAIN,is-ssl.mzstatic.com.itunes-apple.com.akadns.net
