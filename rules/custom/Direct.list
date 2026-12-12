@@ -470,6 +470,16 @@ DOMAIN-SUFFIX,115.com
 DOMAIN-SUFFIX,jetbrains.com
 DOMAIN-SUFFIX,ugreengroup.com
 DOMAIN-SUFFIX,msftconnecttest.com
+
+# === iCloud 同步与设备注册（近期实测曾落入海外兜底）===
+DOMAIN-SUFFIX,icloud.com
+DOMAIN-SUFFIX,icloud-content.com
+DOMAIN-SUFFIX,icloud.com.cn
+DOMAIN-SUFFIX,apple-cloudkit.com
+DOMAIN-SUFFIX,apple-cloudkit.com.cn
+DOMAIN-SUFFIX,icloud.apple.com
+DOMAIN-SUFFIX,icloud-content.apple.com
+
 DOMAIN-SUFFIX,appstorrent.ru
 DOMAIN-SUFFIX,zerotier.com
 DOMAIN-SUFFIX,imgse.com
