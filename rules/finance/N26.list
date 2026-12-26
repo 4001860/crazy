@@ -1,0 +1,5 @@
+# --- N26 银行专属规则集 ---
+DOMAIN-SUFFIX,n26.com
+DOMAIN-SUFFIX,n26.de
+DOMAIN-SUFFIX,tech26.de
+DOMAIN-SUFFIX,number26.de

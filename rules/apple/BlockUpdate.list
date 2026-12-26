@@ -1,0 +1,15 @@
+# --- 苹果系统升级屏蔽规则集 ---
+# 适用场景：屏蔽 iOS / iPadOS / macOS / tvOS 自动检测并提示系统更新
+# 策略推荐：屏蔽苹果更新 (默认 REJECT；需升级系统时切为 DIRECT)
+
+DOMAIN,mesu.apple.com
+DOMAIN,gdmf.apple.com
+DOMAIN,updates-http.cdn-apple.com
+DOMAIN,updates.cdn-apple.com
+DOMAIN,swscan.apple.com
+DOMAIN,swquery.apple.com
+DOMAIN,swdownload.apple.com
+DOMAIN,swcdn.apple.com
+DOMAIN,swdist.apple.com
+DOMAIN,ns.itunes.apple.com
+DOMAIN-SUFFIX,appldnld.apple.com
