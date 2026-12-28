@@ -3,7 +3,7 @@ DOMAIN-SUFFIX,ad-sdk-config.youdao.com
 DOMAIN-SUFFIX,gorgon.youdao.com
 DOMAIN-SUFFIX,dsp-impr2.youdao.com
 DOMAIN-SUFFIX,ydpushserver.youdao.com
-DOMAIN-SUFFIX,rdelivery.qq.com
+# DOMAIN-SUFFIX,rdelivery.qq.com  # 注释避免误杀微信/小程序配置下发
 DOMAIN-SUFFIX,msmp.abchina.com.cn
 DOMAIN-SUFFIX,gdtimg.com
 DOMAIN-SUFFIX,ugdtimg.com
