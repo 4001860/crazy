@@ -3,6 +3,14 @@
   "description": "Crazy 自用全量图标集（63 个精选 + 355 个 Qure Color，共 418 个，全部托管于自有仓库）",
   "icons": [
     {
+      "name": "US Diag (iOS)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/ios/US_Diag.png"
+    },
+    {
+      "name": "US (iOS)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/ios/US.png"
+    },
+    {
       "name": "AdBlack",
       "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/AdBlack.png"
     },
