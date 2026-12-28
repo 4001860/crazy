@@ -46,8 +46,6 @@ DOMAIN-SUFFIX,ucweb.com
 DOMAIN-SUFFIX,alibabachengdun.com
 DOMAIN-SUFFIX,goofish.com
 DOMAIN-SUFFIX,xianyu.com
-DOMAIN-SUFFIX,2.taobao.com
-DOMAIN-SUFFIX,idle.taobao.com
 DOMAIN-KEYWORD,xianyu
 DOMAIN-KEYWORD,goofish
 
@@ -56,13 +54,10 @@ DOMAIN-SUFFIX,qq.com
 DOMAIN-SUFFIX,weixin.com
 DOMAIN-SUFFIX,wechat.com
 DOMAIN-SUFFIX,weixinbridge.com
-DOMAIN-SUFFIX,wxs.qq.com
 DOMAIN-SUFFIX,servicewechat.com
-DOMAIN-SUFFIX,weixin.qq.com
 DOMAIN-KEYWORD,weixin
 DOMAIN-KEYWORD,wechat
 DOMAIN-SUFFIX,wxwork.com
-DOMAIN-SUFFIX,work.weixin.qq.com
 DOMAIN-KEYWORD,wxwork
 DOMAIN-SUFFIX,tencent.com
 DOMAIN-SUFFIX,tencent-cloud.net
@@ -91,8 +86,6 @@ DOMAIN-KEYWORD,youdao
 DOMAIN-SUFFIX,youdao.com
 DOMAIN-SUFFIX,ydstatic.com
 DOMAIN-SUFFIX,youdaoui.com
-DOMAIN-SUFFIX,dict.youdao.com
-DOMAIN-SUFFIX,fanyi.youdao.com
 DOMAIN-SUFFIX,163.com
 DOMAIN-SUFFIX,126.com
 DOMAIN-SUFFIX,126.net
@@ -238,9 +231,6 @@ DOMAIN-SUFFIX,miot-spec.org
 DOMAIN-SUFFIX,xiaomixiaoai.com
 DOMAIN-SUFFIX,miui.com
 DOMAIN-SUFFIX,mijia.tech
-DOMAIN-SUFFIX,io.mi.com
-DOMAIN-SUFFIX,home.mi.com
-DOMAIN-SUFFIX,account.xiaomi.com
 DOMAIN-KEYWORD,xiaomi
 DOMAIN-KEYWORD,mijia
 # 西门子智能洗碗机 (Home Connect / 晶御智能)
@@ -319,7 +309,6 @@ DOMAIN-SUFFIX,ott4china.com
 DOMAIN-KEYWORD,189smarthome
 DOMAIN-KEYWORD,ott4china
 DOMAIN-KEYWORD,xygj
-DOMAIN-SUFFIX,ah.189.cn
 DOMAIN-SUFFIX,ah189.cn
 DOMAIN-SUFFIX,189ah.cn
 DOMAIN-SUFFIX,ahtelecom.com.cn
@@ -340,9 +329,6 @@ DOMAIN-SUFFIX,chinatelecom-h.com
 DOMAIN-SUFFIX,chinatelecom.com.hk
 DOMAIN-SUFFIX,chinatelecom.com.mo
 DOMAIN-SUFFIX,chntel.com
-DOMAIN-SUFFIX,smartwifi.189.cn
-DOMAIN-SUFFIX,wifi.189.cn
-DOMAIN-SUFFIX,h5.189.cn
 DOMAIN-SUFFIX,189.cn
 DOMAIN-SUFFIX,189jk.cn
 DOMAIN-SUFFIX,189qas.com
@@ -576,6 +562,4 @@ DOMAIN-SUFFIX,sf-car.com
 DOMAIN-SUFFIX,12306.cn
 
 # === 贴吧核心与百度直连补充 ===
-USER-AGENT,tieba*
-USER-AGENT,Baidu*
 DOMAIN-SUFFIX,duapp.com
