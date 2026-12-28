@@ -13,7 +13,7 @@
 | `rules/apple/` | 苹果专项规则（`TestFlight.list`、`BlockUpdate.list`） |
 | `rules/finance/` | 金融与交易所分流（Binance / Bybit / N26 / SafePal / Wise / bet365） |
 | `rules/vowifi/` | 多国运营商 VoWiFi 精准出口规则（AU / DE / HK / IS / NL / NZ / TH / UA / UK / US） |
-| `icons/` & `crazy_iconset.json` | 策略组统一图标包（63 枚 PNG） |
+| `icons/` & `crazy_iconset.json` | 策略组统一图标包（63 枚自选 + 355 枚 Qure Color，共 418 枚 PNG） |
 | `scripts/` | Surge 排查上报脚本与 Sub-Store 重命名脚本 |
 
 ## 维护约定

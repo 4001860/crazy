@@ -1,6 +1,6 @@
 {
   "name": "Crazy IconSet",
-  "description": "Crazy 自用 Surge 图标集 (共 63 个精选图标)",
+  "description": "Crazy 自用全量图标集（63 个精选 + 355 个 Qure Color，共 418 个，全部托管于自有仓库）",
   "icons": [
     {
       "name": "AdBlack",
@@ -253,6 +253,1426 @@
     {
       "name": "surge",
       "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/surge.png"
+    },
+    {
+      "name": "Quantumult_X",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Quantumult_X.png"
+    },
+    {
+      "name": "Qure",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Qure.png"
+    },
+    {
+      "name": "Direct (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Direct.png"
+    },
+    {
+      "name": "Proxy (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Proxy.png"
+    },
+    {
+      "name": "Reject (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Reject.png"
+    },
+    {
+      "name": "Static (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Static.png"
+    },
+    {
+      "name": "Available",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Available.png"
+    },
+    {
+      "name": "Round_Robin (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Round_Robin.png"
+    },
+    {
+      "name": "SSID",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/SSID.png"
+    },
+    {
+      "name": "ULB",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/ULB.png"
+    },
+    {
+      "name": "Global (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Global.png"
+    },
+    {
+      "name": "Domestic",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Domestic.png"
+    },
+    {
+      "name": "DomesticMedia",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/DomesticMedia.png"
+    },
+    {
+      "name": "StreamingSE",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/StreamingSE.png"
+    },
+    {
+      "name": "HKMTMedia (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/HKMTMedia.png"
+    },
+    {
+      "name": "Auto (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Auto.png"
+    },
+    {
+      "name": "Streaming",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Streaming.png"
+    },
+    {
+      "name": "ForeignMedia",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/ForeignMedia.png"
+    },
+    {
+      "name": "Back (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Back.png"
+    },
+    {
+      "name": "StreamingCN",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/StreamingCN.png"
+    },
+    {
+      "name": "Final (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Final.png"
+    },
+    {
+      "name": "Hijacking",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Hijacking.png"
+    },
+    {
+      "name": "Advertising",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Advertising.png"
+    },
+    {
+      "name": "AdWhite",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/AdWhite.png"
+    },
+    {
+      "name": "AdBlack (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/AdBlack.png"
+    },
+    {
+      "name": "Frog",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Frog.png"
+    },
+    {
+      "name": "STARZ",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/STARZ.png"
+    },
+    {
+      "name": "AmyTelecom",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/AmyTelecom.png"
+    },
+    {
+      "name": "Star_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Star_1.png"
+    },
+    {
+      "name": "Star+",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Star+.png"
+    },
+    {
+      "name": "Blackhole",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Blackhole.png"
+    },
+    {
+      "name": "Bamboo",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Bamboo.png"
+    },
+    {
+      "name": "Cat",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Cat.png"
+    },
+    {
+      "name": "Lambda",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Lambda.png"
+    },
+    {
+      "name": "Panda (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Panda.png"
+    },
+    {
+      "name": "SSL",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/SSL.png"
+    },
+    {
+      "name": "5iTV",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/5iTV.png"
+    },
+    {
+      "name": "Nfcloud",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Nfcloud.png"
+    },
+    {
+      "name": "Catnet",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Catnet.png"
+    },
+    {
+      "name": "HC",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/HC.png"
+    },
+    {
+      "name": "AbemaTV",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/AbemaTV.png"
+    },
+    {
+      "name": "AfreecaTV",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/AfreecaTV.png"
+    },
+    {
+      "name": "Africa_Map",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Africa_Map.png"
+    },
+    {
+      "name": "AGA",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/AGA.png"
+    },
+    {
+      "name": "AIA",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/AIA.png"
+    },
+    {
+      "name": "Airport",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Airport.png"
+    },
+    {
+      "name": "Alibaba",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Alibaba.png"
+    },
+    {
+      "name": "All4",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/All4.png"
+    },
+    {
+      "name": "Amazon",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Amazon.png"
+    },
+    {
+      "name": "Amazon_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Amazon_1.png"
+    },
+    {
+      "name": "America_Map",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/America_Map.png"
+    },
+    {
+      "name": "Apple",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Apple.png"
+    },
+    {
+      "name": "Apple_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Apple_1.png"
+    },
+    {
+      "name": "Apple_2",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Apple_2.png"
+    },
+    {
+      "name": "Apple_Fitness+",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Apple_Fitness+.png"
+    },
+    {
+      "name": "Apple_Fitness+_Letter",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Apple_Fitness+_Letter.png"
+    },
+    {
+      "name": "Apple_Fitness",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Apple_Fitness.png"
+    },
+    {
+      "name": "Apple_Music",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Apple_Music.png"
+    },
+    {
+      "name": "Apple_News",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Apple_News.png"
+    },
+    {
+      "name": "Apple_TV",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Apple_TV.png"
+    },
+    {
+      "name": "Apple_TV_Plus",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Apple_TV_Plus.png"
+    },
+    {
+      "name": "Apple_Update",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Apple_Update.png"
+    },
+    {
+      "name": "App_Store",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/App_Store.png"
+    },
+    {
+      "name": "Area",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Area.png"
+    },
+    {
+      "name": "Asia_Map",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Asia_Map.png"
+    },
+    {
+      "name": "AU",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/AU.png"
+    },
+    {
+      "name": "Australia (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Australia.png"
+    },
+    {
+      "name": "Available_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Available_1.png"
+    },
+    {
+      "name": "Azure",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Azure.png"
+    },
+    {
+      "name": "Bahamut (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Bahamut.png"
+    },
+    {
+      "name": "BBC_iPlayer",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/BBC_iPlayer.png"
+    },
+    {
+      "name": "BBC_iPlayer_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/BBC_iPlayer_1.png"
+    },
+    {
+      "name": "BBC_iPlayer_2",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/BBC_iPlayer_2.png"
+    },
+    {
+      "name": "BGP",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/BGP.png"
+    },
+    {
+      "name": "bilibili (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/bilibili.png"
+    },
+    {
+      "name": "bilibili_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/bilibili_1.png"
+    },
+    {
+      "name": "bilibili_2",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/bilibili_2.png"
+    },
+    {
+      "name": "bilibili_3",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/bilibili_3.png"
+    },
+    {
+      "name": "bilibili_4",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/bilibili_4.png"
+    },
+    {
+      "name": "Blinkload",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Blinkload.png"
+    },
+    {
+      "name": "Blinkload_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Blinkload_1.png"
+    },
+    {
+      "name": "Bookpedia",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Bookpedia.png"
+    },
+    {
+      "name": "BosLife",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/BosLife.png"
+    },
+    {
+      "name": "BosLife_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/BosLife_1.png"
+    },
+    {
+      "name": "Bot",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Bot.png"
+    },
+    {
+      "name": "BR",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/BR.png"
+    },
+    {
+      "name": "Brazil",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Brazil.png"
+    },
+    {
+      "name": "Bypass",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Bypass.png"
+    },
+    {
+      "name": "CA",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/CA.png"
+    },
+    {
+      "name": "Canada",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Canada.png"
+    },
+    {
+      "name": "CC",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/CC.png"
+    },
+    {
+      "name": "Cellular",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Cellular.png"
+    },
+    {
+      "name": "China (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/China.png"
+    },
+    {
+      "name": "China_Map",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/China_Map.png"
+    },
+    {
+      "name": "Cloudflare",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Cloudflare.png"
+    },
+    {
+      "name": "Clubhouse",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Clubhouse.png"
+    },
+    {
+      "name": "Clubhouse_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Clubhouse_1.png"
+    },
+    {
+      "name": "Clubhouse_2",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Clubhouse_2.png"
+    },
+    {
+      "name": "CN",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/CN.png"
+    },
+    {
+      "name": "Cryptocurrency",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Cryptocurrency.png"
+    },
+    {
+      "name": "Cryptocurrency_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Cryptocurrency_1.png"
+    },
+    {
+      "name": "Cryptocurrency_2",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Cryptocurrency_2.png"
+    },
+    {
+      "name": "Cryptocurrency_3",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Cryptocurrency_3.png"
+    },
+    {
+      "name": "Cydia",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Cydia.png"
+    },
+    {
+      "name": "Daily",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Daily.png"
+    },
+    {
+      "name": "DAZN",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/DAZN.png"
+    },
+    {
+      "name": "DAZN_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/DAZN_1.png"
+    },
+    {
+      "name": "DAZN_2",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/DAZN_2.png"
+    },
+    {
+      "name": "DE",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/DE.png"
+    },
+    {
+      "name": "deezer",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/deezer.png"
+    },
+    {
+      "name": "deezer_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/deezer_1.png"
+    },
+    {
+      "name": "deezer_2",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/deezer_2.png"
+    },
+    {
+      "name": "Dinosaur",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Dinosaur.png"
+    },
+    {
+      "name": "Discord",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Discord.png"
+    },
+    {
+      "name": "discovery+",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/discovery+.png"
+    },
+    {
+      "name": "Disney+ (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Disney+.png"
+    },
+    {
+      "name": "Disney+_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Disney+_1.png"
+    },
+    {
+      "name": "Disney+_2",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Disney+_2.png"
+    },
+    {
+      "name": "Disney",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Disney.png"
+    },
+    {
+      "name": "Download",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Download.png"
+    },
+    {
+      "name": "Drill",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Drill.png"
+    },
+    {
+      "name": "EG",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/EG.png"
+    },
+    {
+      "name": "Egypt",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Egypt.png"
+    },
+    {
+      "name": "Emby",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Emby.png"
+    },
+    {
+      "name": "encoreTVB",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/encoreTVB.png"
+    },
+    {
+      "name": "ESPN+",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/ESPN+.png"
+    },
+    {
+      "name": "ESPN+_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/ESPN+_1.png"
+    },
+    {
+      "name": "ESPN+_2",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/ESPN+_2.png"
+    },
+    {
+      "name": "EU",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/EU.png"
+    },
+    {
+      "name": "European_Union",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/European_Union.png"
+    },
+    {
+      "name": "Europe_Map",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Europe_Map.png"
+    },
+    {
+      "name": "Facebook",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Facebook.png"
+    },
+    {
+      "name": "FI",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/FI.png"
+    },
+    {
+      "name": "Filter",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Filter.png"
+    },
+    {
+      "name": "Final_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Final_1.png"
+    },
+    {
+      "name": "Find_My",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Find_My.png"
+    },
+    {
+      "name": "Finland",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Finland.png"
+    },
+    {
+      "name": "Flamingo",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Flamingo.png"
+    },
+    {
+      "name": "FOX",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/FOX.png"
+    },
+    {
+      "name": "FR",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/FR.png"
+    },
+    {
+      "name": "France",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/France.png"
+    },
+    {
+      "name": "friDay",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/friDay.png"
+    },
+    {
+      "name": "fuboTV",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/fuboTV.png"
+    },
+    {
+      "name": "Game (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Game.png"
+    },
+    {
+      "name": "Germany (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Germany.png"
+    },
+    {
+      "name": "GIA",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/GIA.png"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/GitHub.png"
+    },
+    {
+      "name": "GitHub_Letter",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/GitHub_Letter.png"
+    },
+    {
+      "name": "Google (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Google.png"
+    },
+    {
+      "name": "Google_Drive",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Google_Drive.png"
+    },
+    {
+      "name": "Google_Opinion_Rewards",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Google_Opinion_Rewards.png"
+    },
+    {
+      "name": "Google_Search",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Google_Search.png"
+    },
+    {
+      "name": "HBO",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/HBO.png"
+    },
+    {
+      "name": "HBO_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/HBO_1.png"
+    },
+    {
+      "name": "HBO_2",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/HBO_2.png"
+    },
+    {
+      "name": "HBO_GO",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/HBO_GO.png"
+    },
+    {
+      "name": "HBO_GO_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/HBO_GO_1.png"
+    },
+    {
+      "name": "HBO_GO_2",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/HBO_GO_2.png"
+    },
+    {
+      "name": "HBO_Max",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/HBO_Max.png"
+    },
+    {
+      "name": "Heart",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Heart.png"
+    },
+    {
+      "name": "HK",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/HK.png"
+    },
+    {
+      "name": "Hong_Kong (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Hong_Kong.png"
+    },
+    {
+      "name": "Hulu",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Hulu.png"
+    },
+    {
+      "name": "Hulu_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Hulu_1.png"
+    },
+    {
+      "name": "iCloud",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/iCloud.png"
+    },
+    {
+      "name": "IEPL",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/IEPL.png"
+    },
+    {
+      "name": "IN",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/IN.png"
+    },
+    {
+      "name": "India",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/India.png"
+    },
+    {
+      "name": "Infuse",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Infuse.png"
+    },
+    {
+      "name": "Infuse_7",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Infuse_7.png"
+    },
+    {
+      "name": "Ingress",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Ingress.png"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Instagram.png"
+    },
+    {
+      "name": "IPLC",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/IPLC.png"
+    },
+    {
+      "name": "iQIYI&bilibili",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/iQIYI&bilibili.png"
+    },
+    {
+      "name": "iQIYI",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/iQIYI.png"
+    },
+    {
+      "name": "ITV",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/ITV.png"
+    },
+    {
+      "name": "ITV_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/ITV_1.png"
+    },
+    {
+      "name": "ITV_2",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/ITV_2.png"
+    },
+    {
+      "name": "Japan (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Japan.png"
+    },
+    {
+      "name": "JOOX (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/JOOX.png"
+    },
+    {
+      "name": "JP",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/JP.png"
+    },
+    {
+      "name": "KKBOX",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/KKBOX.png"
+    },
+    {
+      "name": "KKTV",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/KKTV.png"
+    },
+    {
+      "name": "Korea (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Korea.png"
+    },
+    {
+      "name": "KR",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/KR.png"
+    },
+    {
+      "name": "Lab",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Lab.png"
+    },
+    {
+      "name": "League_of_Legends",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/League_of_Legends.png"
+    },
+    {
+      "name": "Line (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Line.png"
+    },
+    {
+      "name": "LineTV",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/LineTV.png"
+    },
+    {
+      "name": "LiTV",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/LiTV.png"
+    },
+    {
+      "name": "Lock",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Lock.png"
+    },
+    {
+      "name": "LOL",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/LOL.png"
+    },
+    {
+      "name": "Loop",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Loop.png"
+    },
+    {
+      "name": "Luffy",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Luffy.png"
+    },
+    {
+      "name": "Macao",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Macao.png"
+    },
+    {
+      "name": "Magic",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Magic.png"
+    },
+    {
+      "name": "Mail",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Mail.png"
+    },
+    {
+      "name": "Malaysia (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Malaysia.png"
+    },
+    {
+      "name": "Media (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Media.png"
+    },
+    {
+      "name": "Mickey",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Mickey.png"
+    },
+    {
+      "name": "Microsoft",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Microsoft.png"
+    },
+    {
+      "name": "MO",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/MO.png"
+    },
+    {
+      "name": "Mouse",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Mouse.png"
+    },
+    {
+      "name": "Music_Enhance",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Music_Enhance.png"
+    },
+    {
+      "name": "MY",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/MY.png"
+    },
+    {
+      "name": "My5",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/My5.png"
+    },
+    {
+      "name": "myTV_SUPER",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/myTV_SUPER.png"
+    },
+    {
+      "name": "NBA",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/NBA.png"
+    },
+    {
+      "name": "NBC",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/NBC.png"
+    },
+    {
+      "name": "Netease_Music (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Netease_Music.png"
+    },
+    {
+      "name": "Netease_Music_Unlock",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Netease_Music_Unlock.png"
+    },
+    {
+      "name": "Netflix (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Netflix.png"
+    },
+    {
+      "name": "Netflix_Letter",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Netflix_Letter.png"
+    },
+    {
+      "name": "niconico",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/niconico.png"
+    },
+    {
+      "name": "niconico_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/niconico_1.png"
+    },
+    {
+      "name": "niconico_2",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/niconico_2.png"
+    },
+    {
+      "name": "Notion",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Notion.png"
+    },
+    {
+      "name": "nowe",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/nowe.png"
+    },
+    {
+      "name": "Null_Nation",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Null_Nation.png"
+    },
+    {
+      "name": "Oceania_Map",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Oceania_Map.png"
+    },
+    {
+      "name": "OneDrive (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/OneDrive.png"
+    },
+    {
+      "name": "Ox",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Ox.png"
+    },
+    {
+      "name": "Pandora",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Pandora.png"
+    },
+    {
+      "name": "Paramount",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Paramount.png"
+    },
+    {
+      "name": "PayPal (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/PayPal.png"
+    },
+    {
+      "name": "PBS",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/PBS.png"
+    },
+    {
+      "name": "Peacock",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Peacock.png"
+    },
+    {
+      "name": "Peacock_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Peacock_1.png"
+    },
+    {
+      "name": "Peacock_2",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Peacock_2.png"
+    },
+    {
+      "name": "PH",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/PH.png"
+    },
+    {
+      "name": "Philippines",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Philippines.png"
+    },
+    {
+      "name": "Pig",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Pig.png"
+    },
+    {
+      "name": "Pornhub",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Pornhub.png"
+    },
+    {
+      "name": "Pornhub_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Pornhub_1.png"
+    },
+    {
+      "name": "Pornhub_2",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Pornhub_2.png"
+    },
+    {
+      "name": "PostBox",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/PostBox.png"
+    },
+    {
+      "name": "PostBox_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/PostBox_1.png"
+    },
+    {
+      "name": "Prime_Video",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Prime_Video.png"
+    },
+    {
+      "name": "Prime_Video_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Prime_Video_1.png"
+    },
+    {
+      "name": "Prime_Video_2",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Prime_Video_2.png"
+    },
+    {
+      "name": "Puzzle",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Puzzle.png"
+    },
+    {
+      "name": "QQ",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/QQ.png"
+    },
+    {
+      "name": "Rocket",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Rocket.png"
+    },
+    {
+      "name": "RU",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/RU.png"
+    },
+    {
+      "name": "Russia",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Russia.png"
+    },
+    {
+      "name": "Scholar",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Scholar.png"
+    },
+    {
+      "name": "Server",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Server.png"
+    },
+    {
+      "name": "SG",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/SG.png"
+    },
+    {
+      "name": "Singapore (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Singapore.png"
+    },
+    {
+      "name": "TAG",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/TAG.png"
+    },
+    {
+      "name": "Taiwan (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Taiwan.png"
+    },
+    {
+      "name": "Taobao",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Taobao.png"
+    },
+    {
+      "name": "Telegram (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Telegram.png"
+    },
+    {
+      "name": "Telegram_X",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Telegram_X.png"
+    },
+    {
+      "name": "TestFlight (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/TestFlight.png"
+    },
+    {
+      "name": "TestFlight_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/TestFlight_1.png"
+    },
+    {
+      "name": "TestFlight_2",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/TestFlight_2.png"
+    },
+    {
+      "name": "TH",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/TH.png"
+    },
+    {
+      "name": "Thailand (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Thailand.png"
+    },
+    {
+      "name": "TIDAL",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/TIDAL.png"
+    },
+    {
+      "name": "TIDAL_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/TIDAL_1.png"
+    },
+    {
+      "name": "TIDAL_2",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/TIDAL_2.png"
+    },
+    {
+      "name": "TikTok (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/TikTok.png"
+    },
+    {
+      "name": "TikTok_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/TikTok_1.png"
+    },
+    {
+      "name": "TikTok_2",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/TikTok_2.png"
+    },
+    {
+      "name": "TR",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/TR.png"
+    },
+    {
+      "name": "Tubi",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Tubi.png"
+    },
+    {
+      "name": "Turkey",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Turkey.png"
+    },
+    {
+      "name": "TVB",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/TVB.png"
+    },
+    {
+      "name": "TW",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/TW.png"
+    },
+    {
+      "name": "Twitch",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Twitch.png"
+    },
+    {
+      "name": "Twitter",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Twitter.png"
+    },
+    {
+      "name": "UK",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/UK.png"
+    },
+    {
+      "name": "ULB_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/ULB_1.png"
+    },
+    {
+      "name": "UN",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/UN.png"
+    },
+    {
+      "name": "United_Kingdom (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/United_Kingdom.png"
+    },
+    {
+      "name": "United_Nations",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/United_Nations.png"
+    },
+    {
+      "name": "United_States (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/United_States.png"
+    },
+    {
+      "name": "United_States_Map",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/United_States_Map.png"
+    },
+    {
+      "name": "Unlock",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Unlock.png"
+    },
+    {
+      "name": "US",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/US.png"
+    },
+    {
+      "name": "World_Map (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/World_Map.png"
+    },
+    {
+      "name": "WeTV_Letter",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/WeTV_Letter.png"
+    },
+    {
+      "name": "Vimeo",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Vimeo.png"
+    },
+    {
+      "name": "Viu",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Viu.png"
+    },
+    {
+      "name": "ViuTV",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/ViuTV.png"
+    },
+    {
+      "name": "Siri",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Siri.png"
+    },
+    {
+      "name": "Sling_TV",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Sling_TV.png"
+    },
+    {
+      "name": "Spark",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Spark.png"
+    },
+    {
+      "name": "Speedtest (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Speedtest.png"
+    },
+    {
+      "name": "Spotify (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Spotify.png"
+    },
+    {
+      "name": "SSID_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/SSID_1.png"
+    },
+    {
+      "name": "Stack",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Stack.png"
+    },
+    {
+      "name": "Star",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Star.png"
+    },
+    {
+      "name": "Static_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Static_1.png"
+    },
+    {
+      "name": "Steam",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Steam.png"
+    },
+    {
+      "name": "Want_Want",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Want_Want.png"
+    },
+    {
+      "name": "Want_Want_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Want_Want_1.png"
+    },
+    {
+      "name": "WeChat",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/WeChat.png"
+    },
+    {
+      "name": "WeTV",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/WeTV.png"
+    },
+    {
+      "name": "Round_Robin_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Round_Robin_1.png"
+    },
+    {
+      "name": "VIP",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/VIP.png"
+    },
+    {
+      "name": "WiFi",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/WiFi.png"
+    },
+    {
+      "name": "Windows",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Windows.png"
+    },
+    {
+      "name": "Windows_11 (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Windows_11.png"
+    },
+    {
+      "name": "Yahoo",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Yahoo.png"
+    },
+    {
+      "name": "Yahoo_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Yahoo_1.png"
+    },
+    {
+      "name": "YouTube (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/YouTube.png"
+    },
+    {
+      "name": "YouTube_Letter",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/YouTube_Letter.png"
+    },
+    {
+      "name": "YouTube_Music",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/YouTube_Music.png"
+    },
+    {
+      "name": "Rainbow",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Rainbow.png"
+    },
+    {
+      "name": "Rainbow_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Rainbow_1.png"
+    },
+    {
+      "name": "LA",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/LA.png"
+    },
+    {
+      "name": "LA_Map",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/LA_Map.png"
+    },
+    {
+      "name": "Star_2",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Star_2.png"
+    },
+    {
+      "name": "Linkedin",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Linkedin.png"
+    },
+    {
+      "name": "ssLinks",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/ssLinks.png"
+    },
+    {
+      "name": "Renzhe",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Renzhe.png"
+    },
+    {
+      "name": "Ninja",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Ninja.png"
+    },
+    {
+      "name": "AmyTelecom_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/AmyTelecom_1.png"
+    },
+    {
+      "name": "Pirate_Nation",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Pirate_Nation.png"
+    },
+    {
+      "name": "CreamData",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/CreamData.png"
+    },
+    {
+      "name": "Kakao",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Kakao.png"
+    },
+    {
+      "name": "Weibo",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Weibo.png"
+    },
+    {
+      "name": "Ryan",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Ryan.png"
+    },
+    {
+      "name": "Apeach",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Apeach.png"
+    },
+    {
+      "name": "Brown",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Brown.png"
+    },
+    {
+      "name": "iQIYI_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/iQIYI_1.png"
+    },
+    {
+      "name": "Ring",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Ring.png"
+    },
+    {
+      "name": "Fries",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Fries.png"
+    },
+    {
+      "name": "Naiko",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Naiko.png"
+    },
+    {
+      "name": "Gmail",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Gmail.png"
+    },
+    {
+      "name": "Nintendo",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Nintendo.png"
+    },
+    {
+      "name": "PlayStation",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/PlayStation.png"
+    },
+    {
+      "name": "PlayStation_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/PlayStation_1.png"
+    },
+    {
+      "name": "Xbox",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Xbox.png"
+    },
+    {
+      "name": "Epic_Games",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Epic_Games.png"
+    },
+    {
+      "name": "Argentina",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Argentina.png"
+    },
+    {
+      "name": "AR",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/AR.png"
+    },
+    {
+      "name": "Copilot",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Copilot.png"
+    },
+    {
+      "name": "AI",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/AI.png"
+    },
+    {
+      "name": "ChatGPT",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/ChatGPT.png"
+    },
+    {
+      "name": "Streaming!CN",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Streaming!CN.png"
+    },
+    {
+      "name": "Ukraine (Qure)",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Ukraine.png"
+    },
+    {
+      "name": "UA",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/UA.png"
+    },
+    {
+      "name": "LinkCube",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/LinkCube.png"
+    },
+    {
+      "name": "X",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/X.png"
+    },
+    {
+      "name": "GitHub_1",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/GitHub_1.png"
+    },
+    {
+      "name": "GitHub_2",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/GitHub_2.png"
+    },
+    {
+      "name": "Google_Voice",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Google_Voice.png"
+    },
+    {
+      "name": "Codex",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Codex.png"
+    },
+    {
+      "name": "Apple_Intelligence",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Apple_Intelligence.png"
+    },
+    {
+      "name": "Siri_AI",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Siri_AI.png"
+    },
+    {
+      "name": "Claude",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Claude.png"
+    },
+    {
+      "name": "Google_Antigravity",
+      "url": "https://raw.githubusercontent.com/4001860/crazy/main/icons/qure/Google_Antigravity.png"
     }
   ]
 }
