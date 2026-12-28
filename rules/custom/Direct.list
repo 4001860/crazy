@@ -48,6 +48,17 @@ DOMAIN-SUFFIX,goofish.com
 DOMAIN-SUFFIX,xianyu.com
 DOMAIN-KEYWORD,xianyu
 DOMAIN-KEYWORD,goofish
+DOMAIN-SUFFIX,alisports.com
+DOMAIN-SUFFIX,alipaydns.com
+DOMAIN-SUFFIX,1688.com
+DOMAIN-SUFFIX,dingtalkapps.com
+DOMAIN-SUFFIX,elemecdn.com
+DOMAIN-SUFFIX,xiami.com
+DOMAIN-SUFFIX,fliggy.com
+DOMAIN-SUFFIX,idlefish.com
+DOMAIN-SUFFIX,2shoujie.com
+DOMAIN-KEYWORD,aliyun
+DOMAIN-KEYWORD,dingtalk
 
 # === 腾讯系生态 (微信/企业微信/小程序/腾讯云) ===
 DOMAIN-SUFFIX,qq.com
@@ -71,8 +82,20 @@ DOMAIN-SUFFIX,gtimg.cn
 DOMAIN-SUFFIX,gtimg.com
 DOMAIN-SUFFIX,idqqimg.com
 DOMAIN-SUFFIX,cdn-go.cn
+DOMAIN-SUFFIX,tenpay.com
+DOMAIN-SUFFIX,qqmail.com
+DOMAIN-SUFFIX,foxmail.com
+DOMAIN-SUFFIX,weiyun.com
+DOMAIN-SUFFIX,smtcdns.com
+DOMAIN-SUFFIX,smtcdns.net
+DOMAIN-SUFFIX,tencentyun.com
+DOMAIN-SUFFIX,tencentmind.com
+DOMAIN-SUFFIX,imqq.com
+DOMAIN-SUFFIX,myapp.com
+DOMAIN-KEYWORD,tencent
+DOMAIN-KEYWORD,qzone
 
-# === 字节跳动底层与云服务 ===
+# === 字节跳动系 (抖音/今日头条/西瓜/剪映/飞书/火山云) ===
 DOMAIN-SUFFIX,bytegecko.com
 DOMAIN-SUFFIX,zijieapi.com
 DOMAIN-SUFFIX,ctobsnssdk.com
@@ -80,6 +103,20 @@ DOMAIN-SUFFIX,volces.com
 DOMAIN-SUFFIX,onewsimg.com
 DOMAIN-SUFFIX,vegslb.com
 DOMAIN-SUFFIX,bytednsdoc.com
+DOMAIN-SUFFIX,byteimg.com
+DOMAIN-SUFFIX,bytescm.com
+DOMAIN-SUFFIX,bytetos.com
+DOMAIN-SUFFIX,toutiao.com
+DOMAIN-SUFFIX,toutiaocdn.com
+DOMAIN-SUFFIX,toutiaopage.com
+DOMAIN-SUFFIX,pstatp.com
+DOMAIN-SUFFIX,feishu.cn
+DOMAIN-SUFFIX,feishu.net
+DOMAIN-SUFFIX,feishucdn.com
+DOMAIN-SUFFIX,volccdn.com
+DOMAIN-SUFFIX,jianying.com
+DOMAIN-KEYWORD,toutiao
+DOMAIN-KEYWORD,feishu
 
 # === 网易系 (有道翻译官/网易邮箱) ===
 DOMAIN-KEYWORD,youdao
@@ -95,6 +132,39 @@ DOMAIN-SUFFIX,netease.im
 DOMAIN-SUFFIX,afunapp.com
 DOMAIN-SUFFIX,qiyukf.com
 DOMAIN-SUFFIX,yunxinfw.com
+DOMAIN-SUFFIX,126.am
+
+# === 百度系生态 (百度/网盘/地图/贴吧/文心) ===
+DOMAIN-SUFFIX,baidu.com
+DOMAIN-SUFFIX,baidubce.com
+DOMAIN-SUFFIX,baidubcr.com
+DOMAIN-SUFFIX,baidupcs.com
+DOMAIN-SUFFIX,baidupan.com
+DOMAIN-SUFFIX,baidustatic.com
+DOMAIN-SUFFIX,bdimg.com
+DOMAIN-SUFFIX,bdstatic.com
+DOMAIN-SUFFIX,hao123.com
+DOMAIN-KEYWORD,baidu
+DOMAIN-SUFFIX,tieba.com
+DOMAIN-SUFFIX,tiebaimg.com
+DOMAIN-SUFFIX,tbimgs.com
+DOMAIN-KEYWORD,tieba
+DOMAIN-SUFFIX,duapp.com
+
+# === 京东系生态 (京东/京东云/京东物流) ===
+DOMAIN-SUFFIX,jd.com
+DOMAIN-SUFFIX,jd.hk
+DOMAIN-SUFFIX,jdcloud.com
+DOMAIN-SUFFIX,jcloudlb.com
+DOMAIN-SUFFIX,jdpay.com
+DOMAIN-SUFFIX,jdcache.com
+DOMAIN-SUFFIX,jdcdn.com
+DOMAIN-SUFFIX,3.cn
+DOMAIN-SUFFIX,360buyimg.com
+DOMAIN-KEYWORD,jingdong
+DOMAIN-KEYWORD,360buy
+DOMAIN-SUFFIX,360buy.com
+DOMAIN-SUFFIX,jdl.cn
 
 # === 银行、金融与防风控 ===
 DOMAIN-KEYWORD,abchina
@@ -179,6 +249,7 @@ DOMAIN-SUFFIX,autonavi.com
 DOMAIN-SUFFIX,amap.com
 DOMAIN-SUFFIX,bwton.com
 DOMAIN-SUFFIX,shunchangzhixing.com
+DOMAIN-SUFFIX,sankuai.com
 
 # --- 消息推送与后台 SDK ---
 DOMAIN-SUFFIX,jpush.io
@@ -202,7 +273,7 @@ DOMAIN-SUFFIX,z1cdn.com
 DOMAIN-SUFFIX,ksyuncdn.com
 DOMAIN-SUFFIX,fengimg.com
 
-# === 国内综合应用与硬件 ===
+# === 社交、社区与电商 (拼多多/小红书/微博/知乎/快手/豆瓣) ===
 DOMAIN-SUFFIX,pinduoduo.com
 DOMAIN-SUFFIX,yangkeduo.com
 DOMAIN-SUFFIX,pddpic.com
@@ -215,6 +286,20 @@ DOMAIN-SUFFIX,xesim.cc
 DOMAIN-SUFFIX,xesim.net
 DOMAIN-SUFFIX,cjjd14.com
 DOMAIN-SUFFIX,jomoxc.com
+DOMAIN-SUFFIX,xhscdn.net
+DOMAIN-SUFFIX,weibo.com
+DOMAIN-SUFFIX,weibo.cn
+DOMAIN-SUFFIX,sinaimg.cn
+DOMAIN-SUFFIX,sina.com.cn
+DOMAIN-SUFFIX,sinajs.cn
+DOMAIN-SUFFIX,zhihu.com
+DOMAIN-SUFFIX,zhimg.com
+DOMAIN-SUFFIX,kuaishou.com
+DOMAIN-SUFFIX,douban.com
+DOMAIN-SUFFIX,doubanio.com
+DOMAIN-KEYWORD,zhihu
+DOMAIN-KEYWORD,weibo
+DOMAIN-KEYWORD,xiaohongshu
 # === 全屋智能家电与 IoT 云端直连 ===
 # 石头扫地机 (Roborock G20)
 DOMAIN-SUFFIX,roborock.com
@@ -435,19 +520,16 @@ DOMAIN-SUFFIX,tineco.com.cn
 DOMAIN-KEYWORD,tineco
 DOMAIN-SUFFIX,xhey.top
 DOMAIN-SUFFIX,keyoo.com
-DOMAIN-SUFFIX,cainiao.com
-DOMAIN-SUFFIX,jd.com
-DOMAIN-SUFFIX,jd.hk
-DOMAIN-SUFFIX,jdcloud.com
-DOMAIN-SUFFIX,jcloudlb.com
-DOMAIN-SUFFIX,jdpay.com
-DOMAIN-SUFFIX,jdcache.com
-DOMAIN-SUFFIX,jdcdn.com
-DOMAIN-SUFFIX,3.cn
-DOMAIN-SUFFIX,360buyimg.com
-DOMAIN-KEYWORD,jingdong
-DOMAIN-KEYWORD,360buy
 DOMAIN-SUFFIX,115.com
+
+# === 出行、地图与物流 (滴滴/顺丰/12306/菜鸟) ===
+DOMAIN-SUFFIX,cainiao.com
+DOMAIN-SUFFIX,didiglobal.com
+DOMAIN-SUFFIX,diditaxi.com.cn
+DOMAIN-SUFFIX,udache.com
+DOMAIN-SUFFIX,sf-express.com
+DOMAIN-SUFFIX,sf-car.com
+DOMAIN-SUFFIX,12306.cn
 
 # === 杂项直连域名 ===
 DOMAIN-SUFFIX,jetbrains.com
@@ -465,101 +547,3 @@ DOMAIN-SUFFIX,icloud-content.apple.com
 
 DOMAIN-SUFFIX,zerotier.com
 DOMAIN-SUFFIX,imgse.com
-
-# === 百度贴吧直连 ===
-DOMAIN-SUFFIX,tieba.com
-DOMAIN-SUFFIX,tiebaimg.com
-DOMAIN-SUFFIX,tbimgs.com
-DOMAIN-KEYWORD,tieba
-
-# === 腾讯系核心生态增强 (微信/QQ/语音视频/传输) ===
-DOMAIN-SUFFIX,tenpay.com
-DOMAIN-SUFFIX,qqmail.com
-DOMAIN-SUFFIX,foxmail.com
-DOMAIN-SUFFIX,weiyun.com
-DOMAIN-SUFFIX,smtcdns.com
-DOMAIN-SUFFIX,smtcdns.net
-DOMAIN-SUFFIX,tencentyun.com
-DOMAIN-SUFFIX,tencentmind.com
-DOMAIN-SUFFIX,imqq.com
-DOMAIN-SUFFIX,myapp.com
-DOMAIN-KEYWORD,tencent
-DOMAIN-KEYWORD,qzone
-
-# === 阿里系核心生态增强 (淘宝/天猫/支付宝/高德/钉钉/闲鱼) ===
-DOMAIN-SUFFIX,alisports.com
-DOMAIN-SUFFIX,alipaydns.com
-DOMAIN-SUFFIX,1688.com
-DOMAIN-SUFFIX,dingtalkapps.com
-DOMAIN-SUFFIX,elemecdn.com
-DOMAIN-SUFFIX,xiami.com
-DOMAIN-SUFFIX,fliggy.com
-DOMAIN-SUFFIX,idlefish.com
-DOMAIN-SUFFIX,2shoujie.com
-DOMAIN-KEYWORD,aliyun
-DOMAIN-KEYWORD,dingtalk
-
-# === 字节跳动系 (抖音/今日头条/西瓜/剪映/飞书) ===
-DOMAIN-SUFFIX,byteimg.com
-DOMAIN-SUFFIX,bytescm.com
-DOMAIN-SUFFIX,bytetos.com
-DOMAIN-SUFFIX,toutiao.com
-DOMAIN-SUFFIX,toutiaocdn.com
-DOMAIN-SUFFIX,toutiaopage.com
-DOMAIN-SUFFIX,pstatp.com
-DOMAIN-SUFFIX,feishu.cn
-DOMAIN-SUFFIX,feishu.net
-DOMAIN-SUFFIX,feishucdn.com
-DOMAIN-SUFFIX,volccdn.com
-DOMAIN-SUFFIX,jianying.com
-DOMAIN-KEYWORD,toutiao
-DOMAIN-KEYWORD,feishu
-
-# === 百度系全面直连 (百度/网盘/地图/贴吧/文心) ===
-DOMAIN-SUFFIX,baidu.com
-DOMAIN-SUFFIX,baidubce.com
-DOMAIN-SUFFIX,baidubcr.com
-DOMAIN-SUFFIX,baidupcs.com
-DOMAIN-SUFFIX,baidupan.com
-DOMAIN-SUFFIX,baidustatic.com
-DOMAIN-SUFFIX,bdimg.com
-DOMAIN-SUFFIX,bdstatic.com
-DOMAIN-SUFFIX,hao123.com
-DOMAIN-KEYWORD,baidu
-
-# === 京东系 (JD) ===
-DOMAIN-SUFFIX,360buy.com
-DOMAIN-SUFFIX,jdl.cn
-
-# === 美团与大众点评 ===
-DOMAIN-SUFFIX,sankuai.com
-
-# === 网易生态 ===
-DOMAIN-SUFFIX,126.am
-
-# === 社交、生活与社区 (小红书/微博/知乎/快手/豆瓣/拼多多) ===
-DOMAIN-SUFFIX,xhscdn.net
-DOMAIN-SUFFIX,weibo.com
-DOMAIN-SUFFIX,weibo.cn
-DOMAIN-SUFFIX,sinaimg.cn
-DOMAIN-SUFFIX,sina.com.cn
-DOMAIN-SUFFIX,sinajs.cn
-DOMAIN-SUFFIX,zhihu.com
-DOMAIN-SUFFIX,zhimg.com
-DOMAIN-SUFFIX,kuaishou.com
-DOMAIN-SUFFIX,douban.com
-DOMAIN-SUFFIX,doubanio.com
-DOMAIN-KEYWORD,zhihu
-DOMAIN-KEYWORD,weibo
-DOMAIN-KEYWORD,xiaohongshu
-
-# === 出行、物流与地图 (高德/百度地图/滴滴/顺丰) ===
-DOMAIN-SUFFIX,didiglobal.com
-DOMAIN-SUFFIX,diditaxi.com.cn
-DOMAIN-SUFFIX,udache.com
-DOMAIN-SUFFIX,sf-express.com
-DOMAIN-SUFFIX,sf-car.com
-DOMAIN-SUFFIX,12306.cn
-
-# === 贴吧核心与百度直连补充 ===
-DOMAIN-SUFFIX,duapp.com
